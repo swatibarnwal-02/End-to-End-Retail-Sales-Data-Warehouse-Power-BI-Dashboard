@@ -42,4 +42,4 @@ https://github.com/swatibarnwal-02/End-to-End-Retail-Sales-Data-Warehouse-Power-
 https://github.com/swatibarnwal-02/End-to-End-Retail-Sales-Data-Warehouse-Power-BI-Dashboard/blob/main/Product_Analysis.png.png
 
 3. Data Model Schema
-
+https://github.com/swatibarnwal-02/End-to-End-Retail-Sales-Data-Warehouse-Power-BI-Dashboard/blob/main/Data_Model.png.png
