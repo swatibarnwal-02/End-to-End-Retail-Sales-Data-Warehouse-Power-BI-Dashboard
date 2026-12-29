@@ -40,3 +40,6 @@ https://github.com/swatibarnwal-02/End-to-End-Retail-Sales-Data-Warehouse-Power-
 
 2. Product Analysis
 https://github.com/swatibarnwal-02/End-to-End-Retail-Sales-Data-Warehouse-Power-BI-Dashboard/blob/main/Screenshot%202026-12-28%20200710.png
+
+3. Data Model Schema
+
