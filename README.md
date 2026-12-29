@@ -36,7 +36,7 @@ An interactive end-to-end business intelligence dashboard built in Power BI to m
 📸 Screenshots
 
 1. Executive Overview
-https://github.com/swatibarnwal-02/End-to-End-Retail-Sales-Data-Warehouse-Power-BI-Dashboard/blob/main/Screenshot%202026-12-28%20200710.png
+https://github.com/swatibarnwal-02/End-to-End-Retail-Sales-Data-Warehouse-Power-BI-Dashboard/blob/main/Execuctive_Overview.png.png
 
 2. Product Analysis
 https://github.com/swatibarnwal-02/End-to-End-Retail-Sales-Data-Warehouse-Power-BI-Dashboard/blob/main/Screenshot%202026-12-28%20200710.png
